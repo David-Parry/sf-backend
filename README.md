@@ -4,7 +4,7 @@ A self-contained Contacts REST API built with **FastAPI** + **SQLAlchemy**, back
 **in-memory SQLite database** by default. No external database, container, or migration
 step is needed — start the process and the API is ready.
 
-## Quickstart
+## Quicksart
 
 ```bash
 uv venv && uv pip install -e ".[dev]"     # or: python -m venv .venv && pip install -r requirements.txt
