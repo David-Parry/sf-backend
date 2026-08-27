@@ -19,7 +19,7 @@ Alternatively, with uvicorn directly (adds `--reload`):
 .venv/bin/uvicorn app.main:app --reload
 ```
 
-## Interactive API docs
+## Interactive API documentation
 
 FastAPI generates an OpenAPI schema from the route signatures and Pydantic models, so
 the docs are never out of date with the code. With the server running, three URLs are
